@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Clean.API/Clean.API.csproj" />
+  <Project Path="Clean.Core/Clean.Core.csproj" Id="79b931e8-5527-4e76-b396-e1213b6a7ec3" />
+  <Project Path="Clean.Data/Clean.Data.csproj" Id="147b37f3-9086-4f39-beef-3fc72c71d9e0" />
+  <Project Path="Clean.Service/Clean.Service.csproj" Id="ef9e1374-307a-46f8-9d6c-244c16eafab2" />
+</Solution>
